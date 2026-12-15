@@ -150,6 +150,7 @@ RUN python3 -m pip install --no-cache-dir smpmgr==${SMPMGR_VERSION}
 COPY --chown=${USER}:${USER} .patches/ /tmp/patches/
 RUN git clone --depth 1 -b v${GOLIOTH_SDK_VERSION} \
         https://github.com/golioth/golioth-firmware-sdk ${GOLIOTH_SDK_DIR} && \
+    dos2unix /tmp/patches/*.patch && \
     git -C ${GOLIOTH_SDK_DIR} apply \
         /tmp/patches/golioth-sdk-v${GOLIOTH_SDK_VERSION}-zephyr-4.5.patch && \
     rm -rf /tmp/patches
