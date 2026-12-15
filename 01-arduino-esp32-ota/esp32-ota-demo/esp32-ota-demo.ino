@@ -1,14 +1,10 @@
-/**
- * OTA demo for the ESP32
- */
-
 #include <WiFi.h>
 #include <ArduinoOTA.h>
 #include "esp_ota_ops.h"
 
 // WiFi and OTA settings
-const char* WIFI_SSID = "YOUR_WIFI_SSID";
-const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
+const char* WIFI_SSID = "<YOUR_WIFI_SSID>";
+const char* WIFI_PASSWORD = "<YOUR_WIFI_PASSWORD>";
 const char* OTA_HOSTNAME = "ota-demo";
 const char* OTA_PASSWORD = "OtaPassword";
 
@@ -16,7 +12,7 @@ const char* OTA_PASSWORD = "OtaPassword";
 #define FW_VERSION              "1.0.0"
 
 // App configuration
-#define NUM_BLINKS              1
+#define NUM_BLINKS              2
 #define HEALTH_CHECK_TIMEOUT_MS 15000
 
 // Pins

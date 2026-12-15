@@ -28,14 +28,14 @@ config APP_NUM_BLINKS
 
 config APP_OTA_VERSION_URL
 	string "URL of the text file with the latest version (e.g. 1.0.1)"
-	default "https://github.com/ShawnHymel/introduction-to-ota/releases/latest/download/version.txt"
+	default "https://github.com/ShawnHymel/ota-firmware-updates-for-iot/releases/latest/download/version.txt"
 
 config APP_OTA_IMAGE_URL
 	string "URL of the latest signed image (zephyr.signed.bin)"
-	default "https://github.com/ShawnHymel/introduction-to-ota/releases/latest/download/zephyr.signed.bin"
+	default "https://github.com/ShawnHymel/ota-firmware-updates-for-iot/releases/latest/download/zephyr.signed.bin"
 
 config APP_OTA_CHECK_INTERVAL_SEC
 	int "Seconds between update checks"
-	default 300
+	default 30
 
 source "Kconfig.zephyr"
